@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camilla Edlim | Marketing digital e conteúdo</title>
+<meta name="description" content="Portfólio de Camilla Edlim, especialista em marketing digital, conteúdo, SEO e estratégias de funil de vendas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ece7de; --ink:#2b231d; --muted:#7a6f63; --accent:#6a6b44;
+  --line:#d6cdbf; --surface:#f5f1ea;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#1c1814;--ink:#ece5da;--muted:#a89e91;--accent:#b8b88c;--line:#342d26;--surface:#25201b}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.5rem}
+
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding:1.75rem 0}
+.brand{font-family:var(--serif);font-size:1.4rem;text-decoration:none}
+nav{display:flex;gap:1.75rem;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--ink)}
+
+.hero{padding:clamp(3rem,10vw,7rem) 0 clamp(3rem,8vw,5.5rem)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,13vw,9rem);line-height:.95;letter-spacing:-.02em;margin:0 0 2rem}
+.hero h1 em{color:var(--accent)}
+.hero p{max-width:34rem;margin:0;font-size:1.2rem;color:var(--muted)}
+.hero .cta{display:inline-flex;margin-top:2.25rem;padding:.85rem 1.8rem;background:var(--ink);color:var(--bg);border-radius:2px;text-decoration:none;font-weight:500;font-size:.95rem}
+.hero .cta:hover{background:var(--accent);color:#fff}
+
+section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem 4rem}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+h2{font-family:var(--serif);font-weight:400;font-size:2rem;margin:0;line-height:1.1}
+.sobre p{margin:0 0 1.2rem;font-size:1.1rem;max-width:40rem}
+
+.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem}
+.areas li{border-top:1px solid var(--ink);padding-top:1.25rem}
+.areas h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;margin:0 0 .5rem}
+.areas p{margin:0;color:var(--muted);font-size:.97rem}
+
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{border-bottom:1px solid var(--line)}
+.pubs li:first-child{border-top:1px solid var(--line)}
+.pubs a{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:1.15rem 0;text-decoration:none;transition:color .2s,padding .2s}
+.pubs a:hover{color:var(--accent);padding-left:.5rem}
+.pubs span{font-size:1.05rem}
+.pubs small{color:var(--muted);white-space:nowrap}
+.mais{display:inline-block;margin-top:1.5rem;color:var(--accent);font-weight:500}
+
+.contato p{margin:0 0 1.5rem;font-size:1.1rem;max-width:34rem}
+.contato .email{font-family:var(--serif);font-size:clamp(1.6rem,5vw,2.6rem);text-decoration:none;border-bottom:1px solid var(--accent)}
+.redes{display:flex;gap:1.5rem;margin-top:2rem;flex-wrap:wrap}
+.redes a{color:var(--muted)}
+.redes a:hover{color:var(--ink)}
+
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="brand" href="#inicio">Camilla Edlim</a>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#atuacao">Atuação</a>
+    <a href="#publicacoes">Publicações</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio" class="hero" style="border-top:0">
+    <h1>Camilla<br><em>Edlim</em></h1>
+    <p>Marketing digital com foco em conteúdo, SEO e estratégias de funil de vendas. Comunicação clara, resultado que dá para medir.</p>
+    <a class="cta" href="#publicacoes">Ler publicações</a>
+  </section>
+
+  <section id="sobre" class="sobre grid">
+    <h2>Sobre</h2>
+    <div>
+      <p>Sou especialista em marketing digital, com experiência em gestão de times, produção de conteúdo para web e estratégias de SEO.</p>
+      <p>Escrevo como colunista da Awalé sobre conteúdo estratégico, liderança, cultura organizacional e a psicologia por trás do funil de vendas.</p>
+    </div>
+  </section>
+
+  <section id="atuacao" class="grid">
+    <h2>Atuação</h2>
+    <ul class="areas">
+      <li><h3>Conteúdo</h3><p>Planejamento e produção de conteúdo web pensado para comunicar melhor, não para postar mais.</p></li>
+      <li><h3>SEO</h3><p>Estratégias para ser encontrada por quem procura, com foco em relevância e intenção de busca.</p></li>
+      <li><h3>Funil de vendas</h3><p>Da curiosidade à conversão: jornadas que guiam a pessoa certa até a decisão.</p></li>
+      <li><h3>Gestão de times</h3><p>Formação e liderança de equipes de marketing de alto desempenho.</p></li>
+    </ul>
+  </section>
+
+  <section id="publicacoes" class="grid">
+    <h2>Publicações</h2>
+    <div>
+      <ul class="pubs">
+        <li><a href="https://awale.com.br/marketing-sensorial/"><span>Marketing sensorial e neurodiversidade: o novo paradigma da empatia digital</span><small>Awalé</small></a></li>
+        <li><a href="https://awale.com.br/conteudo-estrategico/"><span>Conteúdo estratégico não é sobre postar mais, é sobre comunicar
