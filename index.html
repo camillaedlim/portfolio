@@ -38,6 +38,11 @@ nav a:hover{color:var(--ink)}
 .hero .cta{display:inline-flex;margin-top:2.25rem;padding:.85rem 1.8rem;background:var(--ink);color:var(--bg);border-radius:2px;text-decoration:none;font-weight:500;font-size:.95rem}
 .hero .cta:hover{background:var(--accent);color:#fff}
 
+.hero{display:flex;align-items:center;gap:clamp(2rem,6vw,5rem)}
+.foto{width:clamp(180px,26vw,320px);height:auto;border-radius:50%;flex-shrink:0}
+@media (max-width:760px){.hero{flex-direction:column;align-items:flex-start}}
+.hero h1{font-size:clamp(3rem,9vw,7rem)}
+  
 section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem 4rem}
 @media (max-width:760px){.grid{grid-template-columns:1fr}}
@@ -82,10 +87,13 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;border-top:1px so
 </header>
 
 <main>
-  <section id="inicio" class="hero" style="border-top:0">
-    <h1>Camilla<br><em>Edlim</em></h1>
-    <p>Marketing digital com foco em conteúdo, SEO e estratégias de funil de vendas. Comunicação clara, resultado que dá para medir.</p>
-    <a class="cta" href="#publicacoes">Ler publicações</a>
+<section id="inicio" class="hero" style="border-top:0">
+    <img class="foto" src="foto.png" alt="Retrato de Camilla Edlim" width="320" height="320">
+    <div class="hero-texto">
+      <h1>Camilla<br><em>Edlim</em></h1>
+      <p>Marketing digital com foco em conteúdo, SEO e estratégias de funil de vendas. Comunicação clara, resultado que dá para medir.</p>
+      <a class="cta" href="#publicacoes">Ler publicações</a>
+    </div>
   </section>
 
   <section id="sobre" class="sobre grid">
