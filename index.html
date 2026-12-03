@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Camilla Edlim | Marketing digital e conteúdo</title>
-<meta name="description" content="Portfólio de Camilla Edlim, especialista em marketing digital, conteúdo, SEO e estratégias de funil de vendas.">
+<title>Camilla Edlim | Marketing digital, conteúdo e SEO</title>
+<meta name="description" content="Camilla Edlim: marketing digital desde 2015, com foco em conteúdo, inbound marketing, SEO, redação e gestão de equipes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -27,44 +27,56 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius
 
 header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding:1.75rem 0}
 .brand{font-family:var(--serif);font-size:1.4rem;text-decoration:none}
-nav{display:flex;gap:1.75rem;font-size:.95rem}
+nav{display:flex;gap:1.5rem;font-size:.95rem;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--muted);transition:color .2s}
 nav a:hover{color:var(--ink)}
 
-.hero{padding:clamp(3rem,10vw,7rem) 0 clamp(3rem,8vw,5.5rem)}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,13vw,9rem);line-height:.95;letter-spacing:-.02em;margin:0 0 2rem}
-.hero h1 em{color:var(--accent)}
-.hero p{max-width:34rem;margin:0;font-size:1.2rem;color:var(--muted)}
-.hero .cta{display:inline-flex;margin-top:2.25rem;padding:.85rem 1.8rem;background:var(--ink);color:var(--bg);border-radius:2px;text-decoration:none;font-weight:500;font-size:.95rem}
-.hero .cta:hover{background:var(--accent);color:#fff}
-
-.hero{display:flex;align-items:center;gap:clamp(2rem,6vw,5rem)}
+.hero{padding:clamp(3rem,10vw,6rem) 0 clamp(3rem,8vw,5rem);display:flex;align-items:center;gap:clamp(2rem,6vw,5rem)}
 .foto{width:clamp(180px,26vw,320px);height:auto;border-radius:50%;flex-shrink:0}
 @media (max-width:760px){.hero{flex-direction:column;align-items:flex-start}}
-.hero h1{font-size:clamp(3rem,9vw,7rem)}
-  
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,9vw,7rem);line-height:.95;letter-spacing:-.02em;margin:0 0 1.75rem}
+.hero h1 em{color:var(--accent)}
+.hero p{max-width:34rem;margin:0;font-size:1.2rem;color:var(--muted)}
+.cta{display:inline-flex;margin-top:2.25rem;padding:.85rem 1.8rem;background:var(--ink);color:var(--bg);border-radius:2px;text-decoration:none;font-weight:500;font-size:.95rem}
+.cta:hover{background:var(--accent);color:#fff}
+
 section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
+.hero{border-top:0}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2rem 4rem}
 @media (max-width:760px){.grid{grid-template-columns:1fr}}
 h2{font-family:var(--serif);font-weight:400;font-size:2rem;margin:0;line-height:1.1}
 .sobre p{margin:0 0 1.2rem;font-size:1.1rem;max-width:40rem}
 
-.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem}
-.areas li{border-top:1px solid var(--ink);padding-top:1.25rem}
-.areas h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;margin:0 0 .5rem}
+.nums{display:flex;flex-wrap:wrap;gap:2rem 3rem;margin-top:2rem}
+.nums b{display:block;font-family:var(--serif);font-weight:400;font-size:3rem;line-height:1;color:var(--accent)}
+.nums span{display:block;max-width:11rem;margin-top:.4rem;color:var(--muted);font-size:.92rem;line-height:1.4}
+
+.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.75rem 1.5rem}
+.areas li{border-top:1px solid var(--ink);padding-top:1.1rem}
+.areas h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;margin:0 0 .4rem}
 .areas p{margin:0;color:var(--muted);font-size:.97rem}
+
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.tags li{padding:.4rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.95rem}
+.sub{margin:0 0 .75rem;font-size:.9rem;color:var(--muted);font-weight:500}
+
+.linha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.5rem 2rem;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.linha:first-of-type{border-top:1px solid var(--line)}
+@media (max-width:600px){.linha{grid-template-columns:1fr}}
+.linha strong{font-weight:500}
+.linha span{color:var(--muted)}
+.bloco+.bloco{margin-top:2.5rem}
 
 .pubs{list-style:none;margin:0;padding:0}
 .pubs li{border-bottom:1px solid var(--line)}
 .pubs li:first-child{border-top:1px solid var(--line)}
-.pubs a{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:1.15rem 0;text-decoration:none;transition:color .2s,padding .2s}
+.pubs a{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:1.1rem 0;text-decoration:none;transition:color .2s,padding .2s}
 .pubs a:hover{color:var(--accent);padding-left:.5rem}
-.pubs span{font-size:1.05rem}
 .pubs small{color:var(--muted);white-space:nowrap}
 .mais{display:inline-block;margin-top:1.5rem;color:var(--accent);font-weight:500}
 
 .contato p{margin:0 0 1.5rem;font-size:1.1rem;max-width:34rem}
-.contato .email{font-family:var(--serif);font-size:clamp(1.6rem,5vw,2.6rem);text-decoration:none;border-bottom:1px solid var(--accent)}
+.email{font-family:var(--serif);font-size:clamp(1.5rem,5vw,2.6rem);text-decoration:none;border-bottom:1px solid var(--accent);word-break:break-all}
 .redes{display:flex;gap:1.5rem;margin-top:2rem;flex-wrap:wrap}
 .redes a{color:var(--muted)}
 .redes a:hover{color:var(--ink)}
@@ -81,17 +93,18 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;border-top:1px so
   <nav>
     <a href="#sobre">Sobre</a>
     <a href="#atuacao">Atuação</a>
+    <a href="#trajetoria">Trajetória</a>
     <a href="#publicacoes">Publicações</a>
     <a href="#contato">Contato</a>
   </nav>
 </header>
 
 <main>
-<section id="inicio" class="hero" style="border-top:0">
+  <section id="inicio" class="hero">
     <img class="foto" src="foto.png" alt="Retrato de Camilla Edlim" width="320" height="320">
-    <div class="hero-texto">
+    <div>
       <h1>Camilla<br><em>Edlim</em></h1>
-      <p>Marketing digital com foco em conteúdo, SEO e estratégias de funil de vendas. Comunicação clara, resultado que dá para medir.</p>
+      <p>Comunicação e marketing desde 2015. Conteúdo, inbound, SEO e gestão de equipes, com resultado que dá para medir.</p>
       <a class="cta" href="#publicacoes">Ler publicações</a>
     </div>
   </section>
@@ -99,19 +112,59 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;border-top:1px so
   <section id="sobre" class="sobre grid">
     <h2>Sobre</h2>
     <div>
-      <p>Sou especialista em marketing digital, com experiência em gestão de times, produção de conteúdo para web e estratégias de SEO.</p>
-      <p>Escrevo como colunista da Awalé sobre conteúdo estratégico, liderança, cultura organizacional e a psicologia por trás do funil de vendas.</p>
+      <p>Sou especialista em marketing digital, com foco em conteúdo, redação e SEO. Trabalho com copywriting, inbound marketing, social media, e-mails e landing pages, sempre ligando o que se escreve ao que a empresa precisa alcançar.</p>
+      <p>Também lidero e formo times de marketing, e escrevo como colunista da Awalé sobre conteúdo estratégico, liderança e a psicologia por trás do funil de vendas.</p>
+      <div class="nums">
+        <div><b>2015</b><span>atuando com comunicação e marketing</span></div>
+        <div><b>9</b><span>colunas publicadas na Awalé</span></div>
+        <div><b>5</b><span>certificações em SEO, GA4, IA e liderança</span></div>
+      </div>
     </div>
   </section>
 
   <section id="atuacao" class="grid">
     <h2>Atuação</h2>
     <ul class="areas">
-      <li><h3>Conteúdo</h3><p>Planejamento e produção de conteúdo web pensado para comunicar melhor, não para postar mais.</p></li>
+      <li><h3>Conteúdo e redação</h3><p>Textos e planejamento de conteúdo web pensados para comunicar melhor, não para postar mais.</p></li>
       <li><h3>SEO</h3><p>Estratégias para ser encontrada por quem procura, com foco em relevância e intenção de busca.</p></li>
-      <li><h3>Funil de vendas</h3><p>Da curiosidade à conversão: jornadas que guiam a pessoa certa até a decisão.</p></li>
-      <li><h3>Gestão de times</h3><p>Formação e liderança de equipes de marketing de alto desempenho.</p></li>
+      <li><h3>Inbound marketing</h3><p>Da curiosidade à conversão: jornadas que guiam a pessoa certa até a decisão.</p></li>
+      <li><h3>Copywriting</h3><p>E-mails, landing pages e peças que explicam o valor e levam à ação.</p></li>
+      <li><h3>Social media</h3><p>Conteúdo para redes conectado à estratégia, e dados que viram insights.</p></li>
+      <li><h3>Gestão de equipes</h3><p>Formação e liderança de times de marketing de alto desempenho.</p></li>
     </ul>
+  </section>
+
+  <section class="grid">
+    <h2>Ferramentas</h2>
+    <div>
+      <p class="sub">Análise e SEO</p>
+      <ul class="tags"><li>Semrush</li><li>Google Analytics 4</li><li>Google Search Console</li></ul>
+      <p class="sub" style="margin-top:1.5rem">Automação e publicação</p>
+      <ul class="tags"><li>RD Station</li><li>HubSpot</li><li>ActiveCampaign</li><li>WordPress</li></ul>
+    </div>
+  </section>
+
+  <section id="trajetoria" class="grid">
+    <h2>Trajetória</h2>
+    <div>
+      <div class="bloco">
+        <p class="sub">Experiência</p>
+        <div class="linha"><strong>Brasil Monks</strong><span>Marketing digital, conteúdo e SEO.</span></div>
+        <div class="linha"><strong>Awalé</strong><span>Colunista. Textos sobre conteúdo estratégico, funil de vendas, liderança e cultura organizacional.</span></div>
+      </div>
+      <div class="bloco">
+        <p class="sub">Formação</p>
+        <div class="linha"><strong>Senac Santa Catarina</strong><span>Formação em comunicação e marketing.</span></div>
+      </div>
+      <div class="bloco">
+        <p class="sub">Certificações</p>
+        <div class="linha"><strong>Semrush</strong><span>How to Boost Lead Generation with SEO</span></div>
+        <div class="linha"><strong>Semrush</strong><span>GA4 para SEO: como os dados ajudam as empresas a crescer</span></div>
+        <div class="linha"><strong>Escola Conquer</strong><span>Inteligência Artificial: eleve sua produtividade e acelere sua carreira</span></div>
+        <div class="linha"><strong>Escola Conquer</strong><span>Do R ao H: um novo olhar para a gestão de pessoas</span></div>
+        <div class="linha"><strong>Fluxus</strong><span>Liderança feminina</span></div>
+      </div>
+    </div>
   </section>
 
   <section id="publicacoes" class="grid">
@@ -119,20 +172,21 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;border-top:1px so
     <div>
       <ul class="pubs">
         <li><a href="https://awale.com.br/marketing-sensorial/"><span>Marketing sensorial e neurodiversidade: o novo paradigma da empatia digital</span><small>Awalé</small></a></li>
-        <li><a href="https://awale.com.br/conteudo-estrategico/"><span>Conteúdo estratégico não é sobre postar mais, é sobre comunicar melhor</span><small>Awalé</small></a></li>
         <li><a href="https://awale.com.br/efeito-zeigarnik/"><span>O efeito Zeigarnik no funil de vendas: como a curiosidade incompleta gera engajamento</span><small>Awalé</small></a></li>
-        <li><a href="https://awale.com.br/gestao-de-equipes/"><span>Gestão de equipes: como melhorar a performance e criar um time de alto desempenho</span><small>Awalé</small></a></li>
+        <li><a href="https://awale.com.br/conteudo-estrategico/"><span>Conteúdo estratégico não é sobre postar mais, é sobre comunicar melhor</span><small>Awalé</small></a></li>
+        <li><a href="https://awale.com.br/formar-uma-equipe/"><span>Como identificar o momento certo de formar uma equipe</span><small>Awalé</small></a></li>
+        <li><a href="https://awale.com.br/foco-e-concentracao/"><span>Técnicas de foco e concentração para melhorar a performance no trabalho</span><small>Awalé</small></a></li>
         <li><a href="https://awale.com.br/inteligen-ia-emocional/"><span>O papel da inteligência emocional na liderança e no trabalho em equipe</span><small>Awalé</small></a></li>
-        <li><a href="https://awale.com.br/cultura-organizacional/"><span>A influência da cultura organizacional no desempenho dos colaboradores</span><small>Awalé</small></a></li>
+        <li><a href="https://awale.com.br/gestao-de-equipes/"><span>Gestão de equipes: como melhorar a performance e criar um time de alto desempenho</span><small>Awalé</small></a></li>
       </ul>
       <a class="mais" href="https://awale.com.br/author/camilla-edlim/">Ver todas as colunas na Awalé</a>
     </div>
   </section>
 
-  <section id="contato" class="contato grid">
+  <section id="contato" class="grid">
     <h2>Contato</h2>
-    <div>
-      <p>Tem um projeto, uma ideia ou quer trocar uma conversa sobre marketing e conteúdo? Escreva para mim.</p>
+    <div class="contato">
+      <p>Tem um projeto, uma vaga ou quer trocar uma ideia sobre marketing e conteúdo? Escreva para mim.</p>
       <a class="email" href="mailto:camilla.edlim@gmail.com">camilla.edlim@gmail.com</a>
       <div class="redes">
         <a href="https://www.linkedin.com/in/camilla-cavalcanti/">LinkedIn</a>
